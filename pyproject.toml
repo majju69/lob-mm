@@ -1,0 +1,25 @@
+[project]
+name = "lob-mm"
+version = "0.1.0"
+description = "C++ limit order book (ITCH 5.0 replay + matching engine) and an Avellaneda-Stoikov market maker"
+readme = "README.md"
+authors = [
+    { name = "Kush Mazumdar", email = "mazumdarkush2002@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+]
+
+[project.scripts]
+lob-mm = "lob_mm:main"
+
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

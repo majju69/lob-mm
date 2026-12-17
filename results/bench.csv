@@ -1,0 +1,5 @@
+book,workload,messages,seconds,million_msgs_per_s,p50_ns,p99_ns,p999_ns
+map,itch,614578,0.0199895,30.745,41,84,125
+fast,itch,614578,0.00809479,75.9226,0,42,83
+map,match,10000000,0.795569,12.5696,42,417,625
+fast,match,10000000,0.240844,41.5206,41,208,333
